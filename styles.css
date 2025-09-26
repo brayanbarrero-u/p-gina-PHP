@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Encabezado */
+.encabezado {
+    background: linear-gradient(90deg, #ffffff, #e3f2fd);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.logo img {
+    height: 60px;
+}
+.menu .nav-link {
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.menu .nav-link:hover {
+    color: #0d6efd;
+}
+
+/* Banner */
+.banner-imagenes img {
+    max-height: 280px;
+    border-radius: 8px;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+.banner-imagenes img:hover {
+    transform: scale(1.05);
+}
+
+/* Carrusel */
+.carousel-caption h1 {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+.carousel-caption p {
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* Contenedores */
+.contenedor {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+.contenedor:hover {
+    transform: translateY(-5px);
+}
+.contenedor h3 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+/* Marketing */
+.tarjeta {
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #0d6efd;
+    color: white;
+    padding: 15px;
+}
+footer .social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+footer .social-icons a:hover {
+    color: #ffc107;
+}
+
+.salir {
+    color: #dc3545;
+    text-decoration: none;
+    font-weight: bold;
+
+}
